@@ -1,0 +1,16 @@
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\obj\Debug\tela de login 3.csprojResolveAssemblyReference.cache
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\obj\Debug\tela_de_login_3.MainForm.resources
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\obj\Debug\tela de login 3.csproj.GenerateResource.Cache
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\bin\Debug\tela de login 3.exe.config
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\bin\Debug\tela de login 3.exe
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\bin\Debug\tela de login 3.pdb
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\obj\Debug\tela de login 3.exe
+C:\Users\Aluno_IOT\Desktop\CSHARP DEV\tela de login 3\tela de login 3\obj\Debug\tela de login 3.pdb
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\bin\Debug\tela de login 3.exe.config
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\bin\Debug\tela de login 3.exe
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\bin\Debug\tela de login 3.pdb
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\obj\Debug\tela de login 3.csprojResolveAssemblyReference.cache
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\obj\Debug\tela_de_login_3.MainForm.resources
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\obj\Debug\tela de login 3.csproj.GenerateResource.Cache
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\obj\Debug\tela de login 3.exe
+C:\Users\aluno_iot.CENTRO40\Desktop\projeto 1\tela de login 3\tela de login 3\obj\Debug\tela de login 3.pdb
